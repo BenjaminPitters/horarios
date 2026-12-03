@@ -2585,7 +2585,7 @@ window.HORARIOS = {
   },
   "Este": {
    "tutor": "T5",
-   "tutor_nombre": "Marta Vera",
+   "tutor_nombre": "Jesús",
    "filas": [
     {
      "franja": "F0",
@@ -5930,7 +5930,7 @@ window.HORARIOS = {
    ]
   },
   "T5": {
-   "nombre": "Marta Vera",
+   "nombre": "Jesús",
    "aula": "Este",
    "filas": [
     {
@@ -21416,7 +21416,7 @@ window.HORARIOS = {
     {
      "dias": {
       "Lunes": [
-       "T5 Marta Vera",
+       "T5 Jesús",
        "T7 Raquel",
        "I2 María G.",
        "TO2 Aitana"
@@ -21522,31 +21522,31 @@ window.HORARIOS = {
     {
      "dias": {
       "Lunes": [
-       "T5 Marta Vera",
+       "T5 Jesús",
        "T6 Marta La.",
        "T7 Raquel",
        "EF1 Fernando"
       ],
       "Martes": [
-       "T5 Marta Vera",
+       "T5 Jesús",
        "T6 Marta La.",
        "T7 Raquel",
        "Ps3 Bárbara"
       ],
       "Miércoles": [
-       "T5 Marta Vera",
+       "T5 Jesús",
        "T6 Marta La.",
        "T7 Raquel",
        "EF1 Fernando"
       ],
       "Jueves": [
-       "T5 Marta Vera",
+       "T5 Jesús",
        "T7 Raquel",
        "O2 Sara",
        "Ps3 Bárbara"
       ],
       "Viernes": [
-       "T5 Marta Vera",
+       "T5 Jesús",
        "T6 Marta La.",
        "T7 Raquel",
        "EF1 Fernando"
@@ -21585,21 +21585,21 @@ window.HORARIOS = {
     {
      "dias": {
       "Lunes": [
-       "T5 Marta Vera",
+       "T5 Jesús",
        "T6 Marta La.",
        "T7 Raquel",
        "EF1 Fernando",
        "O1 Lucía C."
       ],
       "Martes": [
-       "T5 Marta Vera",
+       "T5 Jesús",
        "T6 Marta La.",
        "T7 Raquel",
        "EF1 Fernando",
        "EF2 Alberto"
       ],
       "Miércoles": [
-       "T5 Marta Vera",
+       "T5 Jesús",
        "T6 Marta La.",
        "T7 Raquel",
        "EF1 Fernando",
@@ -21607,7 +21607,7 @@ window.HORARIOS = {
        "EF2 Alberto"
       ],
       "Jueves": [
-       "T5 Marta Vera",
+       "T5 Jesús",
        "T6 Marta La.",
        "T7 Raquel",
        "EF1 Fernando",
@@ -21615,7 +21615,7 @@ window.HORARIOS = {
        "EF2 Alberto"
       ],
       "Viernes": [
-       "T5 Marta Vera",
+       "T5 Jesús",
        "T6 Marta La.",
        "T7 Raquel",
        "EF1 Fernando",
