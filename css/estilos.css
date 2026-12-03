@@ -575,6 +575,17 @@ tr.brk th.tgut .h{color:var(--ink-3)}
   .mom-cell{ min-height:0 !important; padding:1mm 1.4mm !important; }
   .mom-legend{ padding:2mm 3mm !important; box-shadow:none !important; }
   .mom-block, .mom-legend{ break-inside:avoid !important; }
+  /* Turnos: en papel SIEMPRE la tabla con los cinco días, como en las rejillas (anula el modo
+     móvil de @media max-width:720, que deja un solo día). Si en Chrome la escala de impresión
+     pasa de 100, la página se maqueta más estrecha y entraba ese modo (20/11/2026). */
+  .mom-dayswitch{ display:none !important; }
+  .mom-table{ display:table !important; width:100% !important; min-width:0 !important; table-layout:fixed !important; }
+  .mom-table thead{ display:table-header-group !important; }
+  .mom-table tbody{ display:table-row-group !important; }
+  .mom-table tr{ display:table-row !important; grid-template-columns:none !important; }
+  .mom-table th, .mom-table td, .mom-c[data-day]{ display:table-cell !important; }
+  .mom-lbl, .mom-c{ border-bottom:1px solid var(--line) !important; }
+  .mom-lbl{ border-right:1px solid var(--line) !important; }
   .mom-table thead th{ position:static !important; }
   body.printgroup .mom-group{ display:none !important; }
   body.printgroup--coord  .mom-group[data-group="coord"]{ display:flex !important; }
