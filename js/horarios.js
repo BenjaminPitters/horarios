@@ -51,7 +51,7 @@ window.HORARIOS = {
    "Jueves",
    "Viernes"
   ],
-  "generado": "2026-11-20"
+  "generado": "2026-12-03"
  },
  "clases": {
   "Estrella": {
@@ -8496,23 +8496,23 @@ window.HORARIOS = {
      "hora": "13:45–14:00",
      "dias": {
       "Lunes": {
-       "txt": "L · Ida al jardín terapéutico (Oeste)",
+       "txt": "L · Patio (15 min)",
        "tipo": "lectivo"
       },
       "Martes": {
-       "txt": "—",
-       "tipo": "fuera"
+       "txt": "L · Patio (15 min)",
+       "tipo": "lectivo"
       },
       "Miércoles": {
-       "txt": "L · Ida al jardín terapéutico (Sur)",
+       "txt": "L · Patio (15 min)",
        "tipo": "lectivo"
       },
       "Jueves": {
-       "txt": "—",
-       "tipo": "fuera"
+       "txt": "L · Patio (15 min)",
+       "tipo": "lectivo"
       },
       "Viernes": {
-       "txt": "L · Ida al jardín terapéutico (Este)",
+       "txt": "L · Patio (15 min)",
        "tipo": "lectivo"
       }
      }
@@ -21694,20 +21694,24 @@ window.HORARIOS = {
    ]
   },
   {
-   "titulo": "Ida al jardín terapéutico en el patio de tarde (13:45–14:00)",
+   "titulo": "I2 en el patio de tarde (13:45–14:00)",
    "filas": [
     {
      "dias": {
       "Lunes": [
-       "I2 María G. (con Oeste)"
+       "I2 María G."
       ],
-      "Martes": [],
+      "Martes": [
+       "I2 María G."
+      ],
       "Miércoles": [
-       "I2 María G. (con Sur)"
+       "I2 María G."
       ],
-      "Jueves": [],
+      "Jueves": [
+       "I2 María G."
+      ],
       "Viernes": [
-       "I2 María G. (con Este)"
+       "I2 María G."
       ]
      }
     }
