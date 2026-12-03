@@ -52,7 +52,9 @@
 
   /* directorio de códigos -> nombre */
   const DIR = {};
-  Object.entries(H.tutoras || {}).forEach(([c, p]) => DIR[c] = { nombre: p.nombre, rol: 'Tutora' });
+  // Tutor o tutora según cada persona (campo «rol» de horarios.js; si falta, «Tutora»).
+  const rolTutor = c => (H.tutoras && H.tutoras[c] && H.tutoras[c].rol) || 'Tutora';
+  Object.entries(H.tutoras || {}).forEach(([c, p]) => DIR[c] = { nombre: p.nombre, rol: rolTutor(c) });
   Object.entries(H.especialistas || {}).forEach(([c, p]) => DIR[c] = { nombre: p.nombre, rol: p.rol });
   terGroups().forEach(g =>
     Object.entries((H.terapeutas && H.terapeutas[g]) || {}).forEach(([c, p]) => DIR[c] = { nombre: p.nombre, rol: p.rol }));
@@ -222,7 +224,7 @@
   function buildIndex() {
     const idx = [];
     Object.keys(H.clases).forEach(a => idx.push({ label: a, sub: H.clases[a].tutor + ' · ' + (H.clases[a].tutor_nombre || ''), kind: 'Aula', view: 'clases', key: GRUPO, subgroup: a }));
-    Object.keys(H.tutoras).forEach(k => idx.push({ label: H.tutoras[k].nombre, sub: 'Tutor/a · aula ' + (H.tutoras[k].aula || ''), kind: k, view: 'clases', key: '__tutor__', subgroup: H.tutoras[k].aula }));
+    Object.keys(H.tutoras).forEach(k => idx.push({ label: H.tutoras[k].nombre, sub: rolTutor(k) + ' · aula ' + (H.tutoras[k].aula || ''), kind: k, view: 'clases', key: '__tutor__', subgroup: H.tutoras[k].aula }));
     Object.keys(H.especialistas).forEach(k => idx.push({ label: H.especialistas[k].nombre, sub: H.especialistas[k].rol || '', kind: k, view: 'especialistas', key: k }));
     terGroups().forEach(g => Object.keys(H.terapeutas[g] || {}).forEach(k =>
       idx.push({ label: H.terapeutas[g][k].nombre, sub: H.terapeutas[g][k].rol || '', kind: k, view: 'terapeutas', key: k, subgroup: g })));
@@ -432,7 +434,7 @@
       // Filas de clase con altura uniforme (caben asignatura de 2 líneas + chips).
       return `<tr>${gut(f.franja, f.hora, CLASE_ROW)}${cells}</tr>`;
     }).join('');
-    mount(sel || '[data-grid="clases"]', shell(banner('Aula', aula, 'Tutor/a ' + (cl.tutor_nombre || cl.tutor || ''), cl.tutor || '', paFromSel(sel || '[data-grid="clases"]')), rows));
+    mount(sel || '[data-grid="clases"]', shell(banner('Aula', aula, rolTutor(cl.tutor) + ' ' + (cl.tutor_nombre || cl.tutor || ''), cl.tutor || '', paFromSel(sel || '[data-grid="clases"]')), rows));
   }
 
   // ---- PERSONA ----
@@ -839,7 +841,7 @@
     const tc = H.clases[aula].tutor, t = H.tutoras[tc];
     const ninos = (H.alumnado && H.alumnado[aula]) ? Object.keys(H.alumnado[aula]) : [];
     const items = [];
-    if (t) items.push(sel => renderPersona(sel, tc, Object.assign({}, t, { rol: 'Tutor/a · aula ' + aula })));
+    if (t) items.push(sel => renderPersona(sel, tc, Object.assign({}, t, { rol: rolTutor(tc) + ' · aula ' + aula })));
     items.push(sel => renderClase(aula, sel));                       // rejilla del aula
     ninos.forEach(n => items.push(sel => renderAlumno(sel, aula, n)));   // cada niño
     printItems(items);
@@ -911,7 +913,7 @@
         if (sel2 === TUTOR) {
           const tc = H.clases[aula].tutor;
           const t = H.tutoras[tc];
-          if (t) renderPersona('[data-grid="clases"]', tc, Object.assign({}, t, { rol: 'Tutor/a · aula ' + aula }));
+          if (t) renderPersona('[data-grid="clases"]', tc, Object.assign({}, t, { rol: rolTutor(tc) + ' · aula ' + aula }));
           else renderClase(aula);
         }
         else if (sel2 === GRUPO) renderClase(aula);
@@ -919,7 +921,7 @@
       }
       function selAula(aula) {
         const ninos = (H.alumnado && H.alumnado[aula]) ? Object.keys(H.alumnado[aula]) : [];
-        const items = [{ key: TUTOR, label: 'Tutor/a', tone: 'green' }, { key: GRUPO, label: 'Aula', tone: 'red' }]
+        const items = [{ key: TUTOR, label: rolTutor(H.clases[aula].tutor), tone: 'green' }, { key: GRUPO, label: 'Aula', tone: 'red' }]
           .concat(ninos.map(n => ({ key: n, label: n, tone: 'blue' })));
         pills(subWrap, items, TUTOR, sel2 => draw(aula, sel2));
         draw(aula, TUTOR);

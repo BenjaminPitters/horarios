@@ -4452,6 +4452,7 @@ window.HORARIOS = {
   "T1": {
    "nombre": "María C.",
    "aula": "Estrella",
+   "rol": "Tutora",
    "filas": [
     {
      "franja": "F0",
@@ -4822,6 +4823,7 @@ window.HORARIOS = {
   "T2": {
    "nombre": "Carol",
    "aula": "Sol",
+   "rol": "Tutora",
    "filas": [
     {
      "franja": "F0",
@@ -5192,6 +5194,7 @@ window.HORARIOS = {
   "T3": {
    "nombre": "Silvia",
    "aula": "Luna",
+   "rol": "Tutora",
    "filas": [
     {
      "franja": "F0",
@@ -5562,6 +5565,7 @@ window.HORARIOS = {
   "T4": {
    "nombre": "Marta O.",
    "aula": "Norte",
+   "rol": "Tutora",
    "filas": [
     {
      "franja": "F0",
@@ -5932,6 +5936,7 @@ window.HORARIOS = {
   "T5": {
    "nombre": "Jesús",
    "aula": "Este",
+   "rol": "Tutor",
    "filas": [
     {
      "franja": "F0",
@@ -6302,6 +6307,7 @@ window.HORARIOS = {
   "T6": {
    "nombre": "Marta La.",
    "aula": "Oeste",
+   "rol": "Tutora",
    "filas": [
     {
      "franja": "F0",
@@ -6674,6 +6680,7 @@ window.HORARIOS = {
   "T7": {
    "nombre": "Raquel",
    "aula": "Sur",
+   "rol": "Tutora",
    "filas": [
     {
      "franja": "F0",
