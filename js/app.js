@@ -337,7 +337,10 @@
     const fmt = t => Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0');
     return fmt(ini) + '-' + fmt(fin);
   };
-  const gut = (fr, hora, base) => `<th class="tgut" scope="row" style="height:${rowH(fr, base, hora)}px"><span class="f">${esc(clean(fr))}</span>${hora ? `<span class="h">${esc(horaSpan(fr, hora))}</span>` : ''}</th>`;
+  // soloHora: la fila enseña solo la hora, sin el nombre de la franja (L3, 13:00–14:00; dato «solo_hora»).
+  const gut = (fr, hora, base, soloHora) => soloHora && hora
+    ? `<th class="tgut" scope="row" style="height:${rowH(fr, base, hora)}px"><span class="f">${esc(horaSpan(fr, hora))}</span></th>`
+    : `<th class="tgut" scope="row" style="height:${rowH(fr, base, hora)}px"><span class="f">${esc(clean(fr))}</span>${hora ? `<span class="h">${esc(horaSpan(fr, hora))}</span>` : ''}</th>`;
   const brkRow = (fr, hora, base) => `<tr class="brk">${gut(fr, hora, base)}<td colspan="${DIAS.length}"><div class="brk__rule"><span>${esc(clean(fr))} ${esc(clean(hora || ''))}</span></div></td></tr>`;
   // Siesta de Estrella (13:45-14:30): en su aula no hay «Patio tarde», hay siesta. En vez de la banda
   // se pinta una fila por días con «Siesta» y quién acompaña, sacado del bloque «Siesta de Estrella»
@@ -501,7 +504,7 @@
         return `<td class="cell${hasSal ? ' cell--sal' : ''}" data-day="${day}" data-mk="${esc(mk)}"${style}${tipAttr}>
           <div class="cx${oneLine}"><span class="${muted ? 'cx__nl' : 'cx__txt'}">${esc(displayMain || '·')}</span>${room}${salHTML}${extHTML}</div></td>`;
       }).join('');
-      return `<tr${short ? ' class="short"' : ''}>${gut(f.franja, f.hora)}${cells}</tr>`;
+      return `<tr${short ? ' class="short"' : ''}>${gut(f.franja, f.hora, undefined, f.solo_hora)}${cells}</tr>`;
     }).join('');
     mount(sel, shell(banner(mono, persona.nombre, persona.rol || '', '', paFromSel(sel)), rows));
   }

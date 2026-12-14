@@ -10842,11 +10842,12 @@ window.HORARIOS = {
         "txt": "NL",
         "tipo": "no_lectivo"
        }
-      }
+      },
+      "solo_hora": true
      },
      {
       "franja": "Patio tarde",
-      "hora": "13:45–14:00",
+      "hora": "13:30–14:00",
       "dias": {
        "Lunes": {
         "txt": "—",
@@ -10868,7 +10869,8 @@ window.HORARIOS = {
         "txt": "—",
         "tipo": "fuera"
        }
-      }
+      },
+      "solo_hora": true
      },
      {
       "franja": "F7",
