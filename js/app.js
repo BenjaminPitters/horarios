@@ -339,7 +339,7 @@
   };
   // soloHora: la fila enseña solo la hora, sin el nombre de la franja (L3, 13:00–14:00; dato «solo_hora»).
   const gut = (fr, hora, base, soloHora) => soloHora && hora
-    ? `<th class="tgut" scope="row" style="height:${rowH(fr, base, hora)}px"><span class="f">${esc(horaSpan(fr, hora))}</span></th>`
+    ? `<th class="tgut" scope="row" style="height:${rowH(fr, base, hora)}px"><span class="h">${esc(horaSpan(fr, hora))}</span></th>`
     : `<th class="tgut" scope="row" style="height:${rowH(fr, base, hora)}px"><span class="f">${esc(clean(fr))}</span>${hora ? `<span class="h">${esc(horaSpan(fr, hora))}</span>` : ''}</th>`;
   const brkRow = (fr, hora, base) => `<tr class="brk">${gut(fr, hora, base)}<td colspan="${DIAS.length}"><div class="brk__rule"><span>${esc(clean(fr))} ${esc(clean(hora || ''))}</span></div></td></tr>`;
   // Siesta de Estrella (13:45-14:30): en su aula no hay «Patio tarde», hay siesta. En vez de la banda
