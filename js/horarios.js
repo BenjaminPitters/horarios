@@ -51,7 +51,7 @@ window.HORARIOS = {
    "Jueves",
    "Viernes"
   ],
-  "generado": "2026-12-03"
+  "generado": "2026-12-14"
  },
  "clases": {
   "Estrella": {
@@ -10846,7 +10846,7 @@ window.HORARIOS = {
      },
      {
       "franja": "Patio tarde",
-      "hora": "13:45–14:30",
+      "hora": "13:45–14:00",
       "dias": {
        "Lunes": {
         "txt": "—",
