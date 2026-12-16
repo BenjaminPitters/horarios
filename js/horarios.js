@@ -51,7 +51,7 @@ window.HORARIOS = {
    "Jueves",
    "Viernes"
   ],
-  "generado": "2026-12-14"
+  "generado": "2026-12-16"
  },
  "clases": {
   "Estrella": {
@@ -1049,8 +1049,14 @@ window.HORARIOS = {
       "Miércoles": {
        "asig": "Inglés",
        "adultos": [
-        "I2",
-        "I1"
+        "I2"
+       ],
+       "salidas": [
+        {
+         "alumno": "Mateo",
+         "a": "I1",
+         "a_nombre": "Benjie"
+        }
        ]
       },
       "Jueves": {
@@ -8032,7 +8038,7 @@ window.HORARIOS = {
        "tipo": "otro"
       },
       "Miércoles": {
-       "txt": "L · Sol: Inglés · I2",
+       "txt": "L · Sol: Mateo",
        "tipo": "lectivo",
        "aula": "Sol"
       },
@@ -8431,7 +8437,7 @@ window.HORARIOS = {
        "aula": "Norte"
       },
       "Miércoles": {
-       "txt": "L · Sol: Inglés · I1",
+       "txt": "L · Sol: Inglés\n↗ Mateo→I1",
        "tipo": "lectivo",
        "aula": "Sol"
       },
@@ -13894,7 +13900,8 @@ window.HORARIOS = {
         "asig": "Prerrequisitos de Aprendizaje"
        },
        "Miércoles": {
-        "asig": "Inglés"
+        "salida": "I1",
+        "dest_nombre": "Benjie"
        },
        "Jueves": {
         "asig": "Prerrequisitos de Aprendizaje"
