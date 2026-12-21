@@ -51,7 +51,7 @@ window.HORARIOS = {
    "Jueves",
    "Viernes"
   ],
-  "generado": "2026-12-16"
+  "generado": "2026-12-21"
  },
  "clases": {
   "Estrella": {
@@ -2062,8 +2062,7 @@ window.HORARIOS = {
       "Miércoles": {
        "asig": "Prerrequisitos de Lectoescritura",
        "adultos": [
-        "T3",
-        "TO2"
+        "T3"
        ]
       },
       "Jueves": {
@@ -3280,9 +3279,14 @@ window.HORARIOS = {
        ],
        "salidas": [
         {
-         "alumno": "Andrés",
+         "alumno": "Elvira",
          "a": "O2",
          "a_nombre": "Sara"
+        },
+        {
+         "alumno": "Juan",
+         "a": "TO2",
+         "a_nombre": "Aitana"
         }
        ]
       },
@@ -3293,7 +3297,7 @@ window.HORARIOS = {
        ],
        "salidas": [
         {
-         "alumno": "Andrés",
+         "alumno": "Daniela",
          "a": "TO2",
          "a_nombre": "Aitana"
         }
@@ -3364,13 +3368,6 @@ window.HORARIOS = {
        "asig": "Escritura",
        "adultos": [
         "T6"
-       ],
-       "salidas": [
-        {
-         "alumno": "Daniela",
-         "a": "TO2",
-         "a_nombre": "Aitana"
-        }
        ]
       },
       "Martes": {
@@ -3394,7 +3391,7 @@ window.HORARIOS = {
        ],
        "salidas": [
         {
-         "alumno": "Noah",
+         "alumno": "Juan",
          "a": "L1",
          "a_nombre": "Luis"
         }
@@ -3489,7 +3486,7 @@ window.HORARIOS = {
        ],
        "salidas": [
         {
-         "alumno": "Andrés",
+         "alumno": "Micke",
          "a": "L2",
          "a_nombre": "Sheila"
         },
@@ -3548,11 +3545,6 @@ window.HORARIOS = {
          "alumno": "Emma",
          "a": "TO2",
          "a_nombre": "Aitana"
-        },
-        {
-         "alumno": "Micke",
-         "a": "L2",
-         "a_nombre": "Sheila"
         }
        ]
       },
@@ -3567,6 +3559,11 @@ window.HORARIOS = {
          "alumno": "Elvira",
          "a": "TO2",
          "a_nombre": "Aitana"
+        },
+        {
+         "alumno": "Juan",
+         "a": "L1",
+         "a_nombre": "Luis"
         }
        ]
       },
@@ -3593,13 +3590,6 @@ window.HORARIOS = {
        "asig": "Inglés",
        "adultos": [
         "I1"
-       ],
-       "salidas": [
-        {
-         "alumno": "Elvira",
-         "a": "O2",
-         "a_nombre": "Sara"
-        }
        ]
       },
       "Miércoles": {
@@ -3698,9 +3688,9 @@ window.HORARIOS = {
        ],
        "salidas": [
         {
-         "alumno": "Andrés",
-         "a": "L2",
-         "a_nombre": "Sheila"
+         "alumno": "Juan",
+         "a": "O2",
+         "a_nombre": "Sara"
         }
        ]
       },
@@ -3793,6 +3783,11 @@ window.HORARIOS = {
          "alumno": "Micke",
          "a": "L2",
          "a_nombre": "Sheila"
+        },
+        {
+         "alumno": "Noah",
+         "a": "L1",
+         "a_nombre": "Luis"
         }
        ]
       },
@@ -3975,6 +3970,11 @@ window.HORARIOS = {
          "alumno": "Ángela",
          "a": "O1",
          "a_nombre": "Lucía Cubillas"
+        },
+        {
+         "alumno": "Andrés",
+         "a": "TO2",
+         "a_nombre": "Aitana"
         }
        ]
       },
@@ -4132,6 +4132,13 @@ window.HORARIOS = {
        "asig": "Matemáticas",
        "adultos": [
         "T7"
+       ],
+       "salidas": [
+        {
+         "alumno": "Andrés",
+         "a": "L2",
+         "a_nombre": "Sheila"
+        }
        ]
       },
       "Jueves": {
@@ -4144,11 +4151,6 @@ window.HORARIOS = {
          "alumno": "Bosco",
          "a": "L2",
          "a_nombre": "Sheila"
-        },
-        {
-         "alumno": "Esther",
-         "a": "L1",
-         "a_nombre": "Luis"
         }
        ]
       },
@@ -4196,6 +4198,11 @@ window.HORARIOS = {
          "alumno": "Ángela",
          "a": "L2",
          "a_nombre": "Sheila"
+        },
+        {
+         "alumno": "Andrés",
+         "a": "O2",
+         "a_nombre": "Sara"
         }
        ]
       },
@@ -4307,6 +4314,13 @@ window.HORARIOS = {
        "asig": "Ciencias",
        "adultos": [
         "T7"
+       ],
+       "salidas": [
+        {
+         "alumno": "Andrés",
+         "a": "L2",
+         "a_nombre": "Sheila"
+        }
        ]
       },
       "Miércoles": {
@@ -4373,6 +4387,13 @@ window.HORARIOS = {
        "adultos": [
         "EF1",
         "EF2"
+       ],
+       "salidas": [
+        {
+         "alumno": "Esther",
+         "a": "L1",
+         "a_nombre": "Luis"
+        }
        ]
       },
       "Jueves": {
@@ -5241,7 +5262,7 @@ window.HORARIOS = {
        "tipo": "lectivo"
       },
       "Miércoles": {
-       "txt": "L · Prerrequisitos de Lectoescritura · TO2",
+       "txt": "L · Prerrequisitos de Lectoescritura",
        "tipo": "lectivo"
       },
       "Jueves": {
@@ -6354,11 +6375,11 @@ window.HORARIOS = {
        "tipo": "lectivo"
       },
       "Miércoles": {
-       "txt": "L · Lengua · I2\n↗ Andrés→O2",
+       "txt": "L · Lengua · I2\n↗ Elvira→O2\n↗ Juan→TO2",
        "tipo": "lectivo"
       },
       "Jueves": {
-       "txt": "L · Lengua\n↗ Andrés→TO2",
+       "txt": "L · Lengua\n↗ Daniela→TO2",
        "tipo": "lectivo"
       },
       "Viernes": {
@@ -6398,7 +6419,7 @@ window.HORARIOS = {
      "hora": "10:30",
      "dias": {
       "Lunes": {
-       "txt": "L · Escritura\n↗ Daniela→TO2",
+       "txt": "L · Escritura",
        "tipo": "lectivo"
       },
       "Martes": {
@@ -6406,7 +6427,7 @@ window.HORARIOS = {
        "tipo": "lectivo"
       },
       "Miércoles": {
-       "txt": "L · Escritura\n↗ Noah→L1",
+       "txt": "L · Escritura\n↗ Juan→L1",
        "tipo": "lectivo"
       },
       "Jueves": {
@@ -6462,7 +6483,7 @@ window.HORARIOS = {
        "tipo": "lectivo"
       },
       "Jueves": {
-       "txt": "L · Matemáticas\n↗ Andrés→L2\n↗ Daniela→O2",
+       "txt": "L · Matemáticas\n↗ Micke→L2\n↗ Daniela→O2",
        "tipo": "lectivo"
       },
       "Viernes": {
@@ -6484,11 +6505,11 @@ window.HORARIOS = {
        "tipo": "lectivo"
       },
       "Miércoles": {
-       "txt": "L · Matemáticas\n↗ Emma→TO2\n↗ Micke→L2",
+       "txt": "L · Matemáticas\n↗ Emma→TO2",
        "tipo": "lectivo"
       },
       "Jueves": {
-       "txt": "L · Matemáticas · EF1\n↗ Elvira→TO2",
+       "txt": "L · Matemáticas · EF1\n↗ Elvira→TO2\n↗ Juan→L1",
        "tipo": "lectivo"
       },
       "Viernes": {
@@ -6584,7 +6605,7 @@ window.HORARIOS = {
        "tipo": "lectivo"
       },
       "Martes": {
-       "txt": "L · Ciencias\n↗ Andrés→L2",
+       "txt": "L · Ciencias\n↗ Juan→O2",
        "tipo": "lectivo"
       },
       "Miércoles": {
@@ -6771,7 +6792,7 @@ window.HORARIOS = {
      "hora": "10:30",
      "dias": {
       "Lunes": {
-       "txt": "L · Lengua\n↗ Esther→L1\n↗ Ángela→O1",
+       "txt": "L · Lengua\n↗ Esther→L1\n↗ Ángela→O1\n↗ Andrés→TO2",
        "tipo": "lectivo"
       },
       "Martes": {
@@ -6857,11 +6878,11 @@ window.HORARIOS = {
        "tipo": "lectivo"
       },
       "Miércoles": {
-       "txt": "L · Matemáticas",
+       "txt": "L · Matemáticas\n↗ Andrés→L2",
        "tipo": "lectivo"
       },
       "Jueves": {
-       "txt": "L · Matemáticas\n↗ Bosco→L2\n↗ Esther→L1",
+       "txt": "L · Matemáticas\n↗ Bosco→L2",
        "tipo": "lectivo"
       },
       "Viernes": {
@@ -6879,7 +6900,7 @@ window.HORARIOS = {
        "tipo": "lectivo"
       },
       "Martes": {
-       "txt": "L · Matemáticas · T3\n↗ Ángela→L2",
+       "txt": "L · Matemáticas · T3\n↗ Ángela→L2\n↗ Andrés→O2",
        "tipo": "lectivo"
       },
       "Miércoles": {
@@ -6957,7 +6978,7 @@ window.HORARIOS = {
        "tipo": "lectivo"
       },
       "Martes": {
-       "txt": "L · Ciencias",
+       "txt": "L · Ciencias\n↗ Andrés→L2",
        "tipo": "lectivo"
       },
       "Miércoles": {
@@ -7249,7 +7270,7 @@ window.HORARIOS = {
        "aula": "Norte"
       },
       "Jueves": {
-       "txt": "L · Oeste: Matemáticas · T6\n↗ Elvira→TO2",
+       "txt": "L · Oeste: Matemáticas · T6\n↗ Elvira→TO2\n↗ Juan→L1",
        "tipo": "lectivo",
        "aula": "Oeste"
       },
@@ -7389,7 +7410,7 @@ window.HORARIOS = {
        "aula": "Oeste/Sur"
       },
       "Miércoles": {
-       "txt": "L · Oeste/Sur: Educación Física (conj.)",
+       "txt": "L · Oeste/Sur: Educación Física (conj.)\n↗ Esther→L1",
        "tipo": "lectivo",
        "aula": "Oeste/Sur"
       },
@@ -7410,7 +7431,7 @@ window.HORARIOS = {
      "hora": "15:30",
      "dias": {
       "Lunes": {
-       "txt": "L · Oeste/Sur: Educación Física (conj.)\n↗ Micke→L2",
+       "txt": "L · Oeste/Sur: Educación Física (conj.)\n↗ Micke→L2\n↗ Noah→L1",
        "tipo": "lectivo",
        "aula": "Oeste/Sur"
       },
@@ -8063,7 +8084,7 @@ window.HORARIOS = {
        "aula": "Oeste"
       },
       "Martes": {
-       "txt": "L · Oeste: Inglés\n↗ Elvira→O2",
+       "txt": "L · Oeste: Inglés",
        "tipo": "lectivo",
        "aula": "Oeste"
       },
@@ -8289,7 +8310,7 @@ window.HORARIOS = {
        "aula": "Oeste"
       },
       "Miércoles": {
-       "txt": "L · Oeste: Lengua · T6\n↗ Andrés→O2",
+       "txt": "L · Oeste: Lengua · T6\n↗ Elvira→O2\n↗ Juan→TO2",
        "tipo": "lectivo",
        "aula": "Oeste"
       },
@@ -9064,7 +9085,7 @@ window.HORARIOS = {
         "tipo": "no_lectivo"
        },
        "Miércoles": {
-        "txt": "L · Oeste: Andrés",
+        "txt": "L · Oeste: Elvira",
         "tipo": "lectivo",
         "aula": "Oeste"
        },
@@ -9226,9 +9247,9 @@ window.HORARIOS = {
         "tipo": "fuera"
        },
        "Martes": {
-        "txt": "L · Oeste: Elvira",
+        "txt": "L · Sur: Andrés",
         "tipo": "lectivo",
-        "aula": "Oeste"
+        "aula": "Sur"
        },
        "Miércoles": {
         "txt": "—",
@@ -9306,8 +9327,9 @@ window.HORARIOS = {
         "tipo": "fuera"
        },
        "Martes": {
-        "txt": "NL",
-        "tipo": "no_lectivo"
+        "txt": "L · Oeste: Juan",
+        "tipo": "lectivo",
+        "aula": "Oeste"
        },
        "Miércoles": {
         "txt": "—",
@@ -9871,7 +9893,7 @@ window.HORARIOS = {
         "aula": "Luna"
        },
        "Miércoles": {
-        "txt": "L · Oeste: Noah",
+        "txt": "L · Oeste: Juan",
         "tipo": "lectivo",
         "aula": "Oeste"
        },
@@ -9963,9 +9985,9 @@ window.HORARIOS = {
         "aula": "Estrella"
        },
        "Jueves": {
-        "txt": "L · Sur: Esther",
+        "txt": "L · Oeste: Juan",
         "tipo": "lectivo",
-        "aula": "Sur"
+        "aula": "Oeste"
        },
        "Viernes": {
         "txt": "L · Estrella: Inés",
@@ -10018,8 +10040,8 @@ window.HORARIOS = {
         "tipo": "comedor"
        },
        "Miércoles": {
-        "txt": "L · Comedor EBO/Luna",
-        "tipo": "comedor"
+        "txt": "NL",
+        "tipo": "no_lectivo"
        },
        "Jueves": {
         "txt": "L · Comedor Estrella",
@@ -10101,8 +10123,9 @@ window.HORARIOS = {
         "tipo": "no_lectivo"
        },
        "Miércoles": {
-        "txt": "NL",
-        "tipo": "no_lectivo"
+        "txt": "L · Sur: Esther",
+        "tipo": "lectivo",
+        "aula": "Sur"
        },
        "Jueves": {
         "txt": "NL",
@@ -10120,8 +10143,9 @@ window.HORARIOS = {
       "hora": "15:30",
       "dias": {
        "Lunes": {
-        "txt": "NL",
-        "tipo": "no_lectivo"
+        "txt": "L · Oeste: Noah",
+        "tipo": "lectivo",
+        "aula": "Oeste"
        },
        "Martes": {
         "txt": "NL",
@@ -10338,7 +10362,7 @@ window.HORARIOS = {
         "aula": "Oeste"
        },
        "Jueves": {
-        "txt": "L · Oeste: Andrés",
+        "txt": "L · Oeste: Micke",
         "tipo": "lectivo",
         "aula": "Oeste"
        },
@@ -10364,9 +10388,9 @@ window.HORARIOS = {
         "aula": "Sol"
        },
        "Miércoles": {
-        "txt": "L · Oeste: Micke",
+        "txt": "L · Sur: Andrés",
         "tipo": "lectivo",
-        "aula": "Oeste"
+        "aula": "Sur"
        },
        "Jueves": {
         "txt": "L · Sur: Bosco",
@@ -10473,9 +10497,9 @@ window.HORARIOS = {
         "aula": "Sol"
        },
        "Martes": {
-        "txt": "L · Oeste: Andrés",
+        "txt": "L · Sur: Andrés",
         "tipo": "lectivo",
-        "aula": "Oeste"
+        "aula": "Sur"
        },
        "Miércoles": {
         "txt": "NL",
@@ -10837,8 +10861,8 @@ window.HORARIOS = {
         "tipo": "no_lectivo"
        },
        "Miércoles": {
-        "txt": "NL",
-        "tipo": "no_lectivo"
+        "txt": "L · Comedor EBO/Luna",
+        "tipo": "comedor"
        },
        "Jueves": {
         "txt": "NL",
@@ -10856,16 +10880,16 @@ window.HORARIOS = {
       "hora": "13:30–14:00",
       "dias": {
        "Lunes": {
-        "txt": "—",
-        "tipo": "fuera"
+        "txt": "NL",
+        "tipo": "no_lectivo"
        },
        "Martes": {
         "txt": "—",
         "tipo": "fuera"
        },
        "Miércoles": {
-        "txt": "NL",
-        "tipo": "no_lectivo"
+        "txt": "L · Patio",
+        "tipo": "patio"
        },
        "Jueves": {
         "txt": "—",
@@ -11416,12 +11440,12 @@ window.HORARIOS = {
         "aula": "Sol"
        },
        "Miércoles": {
-        "txt": "L · Luna: Prerrequisitos de Lectoescritura · T3",
+        "txt": "L · Oeste: Juan",
         "tipo": "lectivo",
-        "aula": "Luna"
+        "aula": "Oeste"
        },
        "Jueves": {
-        "txt": "L · Oeste: Andrés",
+        "txt": "L · Oeste: Daniela",
         "tipo": "lectivo",
         "aula": "Oeste"
        },
@@ -11468,9 +11492,9 @@ window.HORARIOS = {
       "hora": "10:30",
       "dias": {
        "Lunes": {
-        "txt": "L · Oeste: Daniela",
+        "txt": "L · Sur: Andrés",
         "tipo": "lectivo",
-        "aula": "Oeste"
+        "aula": "Sur"
        },
        "Martes": {
         "txt": "L · Oeste: Escritura · T6\n↗ Emma→O1",
@@ -18024,7 +18048,8 @@ window.HORARIOS = {
         "asig": "Lengua"
        },
        "Miércoles": {
-        "asig": "Lengua"
+        "salida": "O2",
+        "dest_nombre": "Sara"
        },
        "Jueves": {
         "asig": "Lengua"
@@ -18149,8 +18174,7 @@ window.HORARIOS = {
         "asig": "Inglés"
        },
        "Martes": {
-        "salida": "O2",
-        "dest_nombre": "Sara"
+        "asig": "Inglés"
        },
        "Miércoles": {
         "asig": "Inglés"
@@ -18308,7 +18332,8 @@ window.HORARIOS = {
         "asig": "Lengua"
        },
        "Jueves": {
-        "asig": "Lengua"
+        "salida": "TO2",
+        "dest_nombre": "Aitana"
        },
        "Viernes": {
         "asig": "Lengua"
@@ -18341,8 +18366,7 @@ window.HORARIOS = {
       "hora": "10:30",
       "dias": {
        "Lunes": {
-        "salida": "TO2",
-        "dest_nombre": "Aitana"
+        "asig": "Escritura"
        },
        "Martes": {
         "asig": "Escritura"
@@ -18674,7 +18698,8 @@ window.HORARIOS = {
         "asig": "Matemáticas"
        },
        "Jueves": {
-        "asig": "Matemáticas"
+        "salida": "L2",
+        "dest_nombre": "Sheila"
        },
        "Viernes": {
         "asig": "Matemáticas"
@@ -18693,8 +18718,7 @@ window.HORARIOS = {
         "dest_nombre": "Aitana"
        },
        "Miércoles": {
-        "salida": "L2",
-        "dest_nombre": "Sheila"
+        "asig": "Matemáticas"
        },
        "Jueves": {
         "asig": "Matemáticas"
@@ -19191,8 +19215,7 @@ window.HORARIOS = {
         "asig": "Escritura"
        },
        "Miércoles": {
-        "salida": "L1",
-        "dest_nombre": "Luis"
+        "asig": "Escritura"
        },
        "Jueves": {
         "asig": "Escritura"
@@ -19377,7 +19400,8 @@ window.HORARIOS = {
       "hora": "15:30",
       "dias": {
        "Lunes": {
-        "asig": "Educación Física (conj.)"
+        "salida": "L1",
+        "dest_nombre": "Luis"
        },
        "Martes": {
         "asig": "Educación Física (conj.)"
@@ -19395,7 +19419,7 @@ window.HORARIOS = {
      }
     ]
    },
-   "Andrés": {
+   "Juan": {
     "filas": [
      {
       "franja": "F0",
@@ -19429,12 +19453,11 @@ window.HORARIOS = {
         "asig": "Lengua"
        },
        "Miércoles": {
-        "salida": "O2",
-        "dest_nombre": "Sara"
-       },
-       "Jueves": {
         "salida": "TO2",
         "dest_nombre": "Aitana"
+       },
+       "Jueves": {
+        "asig": "Lengua"
        },
        "Viernes": {
         "asig": "Lengua"
@@ -19473,7 +19496,8 @@ window.HORARIOS = {
         "asig": "Escritura"
        },
        "Miércoles": {
-        "asig": "Escritura"
+        "salida": "L1",
+        "dest_nombre": "Luis"
        },
        "Jueves": {
         "asig": "Escritura"
@@ -19518,8 +19542,7 @@ window.HORARIOS = {
         "asig": "Matemáticas"
        },
        "Jueves": {
-        "salida": "L2",
-        "dest_nombre": "Sheila"
+        "asig": "Matemáticas"
        },
        "Viernes": {
         "asig": "Matemáticas"
@@ -19540,7 +19563,8 @@ window.HORARIOS = {
         "asig": "Matemáticas"
        },
        "Jueves": {
-        "asig": "Matemáticas"
+        "salida": "L1",
+        "dest_nombre": "Luis"
        },
        "Viernes": {
         "asig": "Matemáticas"
@@ -19618,8 +19642,8 @@ window.HORARIOS = {
         "asig": "Ciencias"
        },
        "Martes": {
-        "salida": "L2",
-        "dest_nombre": "Sheila"
+        "salida": "O2",
+        "dest_nombre": "Sara"
        },
        "Miércoles": {
         "asig": "Ciencias"
@@ -19678,6 +19702,287 @@ window.HORARIOS = {
    }
   },
   "Sur": {
+   "Andrés": {
+    "filas": [
+     {
+      "franja": "F0",
+      "hora": "9:00",
+      "dias": {
+       "Lunes": {
+        "asig": "Asamblea Conjunta"
+       },
+       "Martes": {
+        "asig": "Asamblea Conjunta"
+       },
+       "Miércoles": {
+        "asig": "Asamblea Conjunta"
+       },
+       "Jueves": {
+        "asig": "Asamblea Conjunta"
+       },
+       "Viernes": {
+        "asig": "Asamblea"
+       }
+      }
+     },
+     {
+      "franja": "F1",
+      "hora": "9:30",
+      "dias": {
+       "Lunes": {
+        "asig": "Arrowsmith"
+       },
+       "Martes": {
+        "asig": "Arrowsmith"
+       },
+       "Miércoles": {
+        "asig": "Arrowsmith"
+       },
+       "Jueves": {
+        "asig": "Arrowsmith"
+       },
+       "Viernes": {
+        "asig": "Arrowsmith"
+       }
+      }
+     },
+     {
+      "franja": "F2",
+      "hora": "10:00",
+      "dias": {
+       "Lunes": {
+        "asig": "Escritura en Lengua"
+       },
+       "Martes": {
+        "asig": "Lengua"
+       },
+       "Miércoles": {
+        "asig": "Lengua"
+       },
+       "Jueves": {
+        "asig": "Lengua"
+       },
+       "Viernes": {
+        "asig": "Capacitación Digital"
+       }
+      }
+     },
+     {
+      "franja": "F3",
+      "hora": "10:30",
+      "dias": {
+       "Lunes": {
+        "salida": "TO2",
+        "dest_nombre": "Aitana"
+       },
+       "Martes": {
+        "asig": "Lengua"
+       },
+       "Miércoles": {
+        "asig": "Escritura en Lengua"
+       },
+       "Jueves": {
+        "asig": "Lengua"
+       },
+       "Viernes": {
+        "asig": "Capacitación Digital"
+       }
+      }
+     },
+     {
+      "franja": "Patio",
+      "hora": "11:00",
+      "dias": {
+       "Lunes": {
+        "label": "Recreo"
+       },
+       "Martes": {
+        "label": "Recreo"
+       },
+       "Miércoles": {
+        "label": "Recreo"
+       },
+       "Jueves": {
+        "label": "Recreo"
+       },
+       "Viernes": {
+        "label": "Recreo"
+       }
+      }
+     },
+     {
+      "franja": "F4",
+      "hora": "11:30",
+      "dias": {
+       "Lunes": {
+        "asig": "Inglés"
+       },
+       "Martes": {
+        "asig": "Inteligencia Emocional"
+       },
+       "Miércoles": {
+        "asig": "Inglés"
+       },
+       "Jueves": {
+        "asig": "Arte"
+       },
+       "Viernes": {
+        "asig": "Lengua"
+       }
+      }
+     },
+     {
+      "franja": "F5",
+      "hora": "12:00",
+      "dias": {
+       "Lunes": {
+        "asig": "Matemáticas"
+       },
+       "Martes": {
+        "asig": "Matemáticas"
+       },
+       "Miércoles": {
+        "salida": "L2",
+        "dest_nombre": "Sheila"
+       },
+       "Jueves": {
+        "asig": "Matemáticas"
+       },
+       "Viernes": {
+        "asig": "Inglés"
+       }
+      }
+     },
+     {
+      "franja": "F6",
+      "hora": "12:30",
+      "dias": {
+       "Lunes": {
+        "asig": "Matemáticas"
+       },
+       "Martes": {
+        "salida": "O2",
+        "dest_nombre": "Sara"
+       },
+       "Miércoles": {
+        "asig": "Matemáticas"
+       },
+       "Jueves": {
+        "asig": "Inglés"
+       },
+       "Viernes": {
+        "asig": "Música"
+       }
+      }
+     },
+     {
+      "franja": "Comida",
+      "hora": "13:00",
+      "dias": {
+       "Lunes": {
+        "label": "Comedor"
+       },
+       "Martes": {
+        "label": "Comedor"
+       },
+       "Miércoles": {
+        "label": "Comedor"
+       },
+       "Jueves": {
+        "label": "Comedor"
+       },
+       "Viernes": {
+        "label": "Comedor"
+       }
+      }
+     },
+     {
+      "franja": "Patio tarde",
+      "hora": "13:45",
+      "dias": {
+       "Lunes": {
+        "label": "Recreo"
+       },
+       "Martes": {
+        "label": "Recreo"
+       },
+       "Miércoles": {
+        "label": "Recreo"
+       },
+       "Jueves": {
+        "label": "Recreo"
+       },
+       "Viernes": {
+        "label": "Recreo"
+       }
+      }
+     },
+     {
+      "franja": "F7",
+      "hora": "14:30",
+      "dias": {
+       "Lunes": {
+        "asig": "Ciencias"
+       },
+       "Martes": {
+        "salida": "L2",
+        "dest_nombre": "Sheila"
+       },
+       "Miércoles": {
+        "asig": "Ciencias"
+       },
+       "Jueves": {
+        "asig": "Ciencias"
+       },
+       "Viernes": {
+        "asig": "Ciencias"
+       }
+      }
+     },
+     {
+      "franja": "F8",
+      "hora": "15:00",
+      "dias": {
+       "Lunes": {
+        "asig": "Educación Física (conj.)"
+       },
+       "Martes": {
+        "asig": "Educación Física (conj.)"
+       },
+       "Miércoles": {
+        "asig": "Educación Física (conj.)"
+       },
+       "Jueves": {
+        "asig": "Educación Física (1h)"
+       },
+       "Viernes": {
+        "asig": "Actividades de la Vida Diaria"
+       }
+      }
+     },
+     {
+      "franja": "F9",
+      "hora": "15:30",
+      "dias": {
+       "Lunes": {
+        "asig": "Educación Física (conj.)"
+       },
+       "Martes": {
+        "asig": "Educación Física (conj.)"
+       },
+       "Miércoles": {
+        "asig": "Educación Física (conj.)"
+       },
+       "Jueves": {
+        "asig": "Educación Física (1h)"
+       },
+       "Viernes": {
+        "asig": "Actividades de la Vida Diaria"
+       }
+      }
+     }
+    ]
+   },
    "Carmen": {
     "filas": [
      {
@@ -20665,8 +20970,7 @@ window.HORARIOS = {
         "asig": "Matemáticas"
        },
        "Jueves": {
-        "salida": "L1",
-        "dest_nombre": "Luis"
+        "asig": "Matemáticas"
        },
        "Viernes": {
         "asig": "Inglés"
@@ -20769,7 +21073,8 @@ window.HORARIOS = {
         "asig": "Educación Física (conj.)"
        },
        "Miércoles": {
-        "asig": "Educación Física (conj.)"
+        "salida": "L1",
+        "dest_nombre": "Luis"
        },
        "Jueves": {
         "asig": "Educación Física (1h)"
@@ -21504,7 +21809,7 @@ window.HORARIOS = {
        "L2 Sheila",
        "T3 Silvia",
        "I2 María G.",
-       "L1 Luis"
+       "L3 Beatriz"
       ],
       "Jueves": [
        "T1 María C.",
@@ -21553,7 +21858,8 @@ window.HORARIOS = {
        "T5 Jesús",
        "T6 Marta La.",
        "T7 Raquel",
-       "EF1 Fernando"
+       "EF1 Fernando",
+       "L3 Beatriz (13:45–14:00)"
       ],
       "Jueves": [
        "T5 Jesús",
