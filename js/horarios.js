@@ -164,8 +164,8 @@ window.HORARIOS = {
       "Lunes": {
        "asig": "Psicomotricidad",
        "adultos": [
-        "TO1",
-        "EF1"
+        "EF1",
+        "T3"
        ]
       },
       "Martes": {
@@ -2094,21 +2094,20 @@ window.HORARIOS = {
       "Lunes": {
        "asig": "Estimulación del Lenguaje",
        "adultos": [
-        "L1",
-        "T3"
+        "L1"
+       ],
+       "salidas": [
+        {
+         "alumno": "Lucas",
+         "a": "TO1",
+         "a_nombre": "Irene"
+        }
        ]
       },
       "Martes": {
        "asig": "Estimulación del Lenguaje",
        "adultos": [
         "L1"
-       ],
-       "salidas": [
-        {
-         "alumno": "Lucas",
-         "a": "O1",
-         "a_nombre": "Lucía Cubillas"
-        }
        ]
       },
       "Miércoles": {
@@ -2518,6 +2517,11 @@ window.HORARIOS = {
          "alumno": "Luis",
          "a": "TO1",
          "a_nombre": "Irene"
+        },
+        {
+         "alumno": "Lucas",
+         "a": "O1",
+         "a_nombre": "Lucía Cubillas"
         }
        ]
       },
@@ -5280,8 +5284,9 @@ window.HORARIOS = {
      "hora": "10:00",
      "dias": {
       "Lunes": {
-       "txt": "L · Est.leng. (apoyo)",
-       "tipo": "lectivo"
+       "txt": "L · Estrella: Psicomotricidad · EF1",
+       "tipo": "lectivo",
+       "aula": "Estrella"
       },
       "Martes": {
        "txt": "NL",
@@ -5518,7 +5523,7 @@ window.HORARIOS = {
        "tipo": "no_lectivo"
       },
       "Martes": {
-       "txt": "L · Juego\n↗ Luis→TO1",
+       "txt": "L · Juego\n↗ Luis→TO1\n↗ Lucas→O1",
        "tipo": "lectivo"
       },
       "Miércoles": {
@@ -7143,7 +7148,7 @@ window.HORARIOS = {
      "hora": "10:00",
      "dias": {
       "Lunes": {
-       "txt": "L · Estrella: Psicomotricidad · TO1",
+       "txt": "L · Estrella: Psicomotricidad · T3",
        "tipo": "lectivo",
        "aula": "Estrella"
       },
@@ -8705,9 +8710,8 @@ window.HORARIOS = {
         "aula": "Norte"
        },
        "Martes": {
-        "txt": "L · Luna: Lucas",
-        "tipo": "lectivo",
-        "aula": "Luna"
+        "txt": "NL",
+        "tipo": "no_lectivo"
        },
        "Miércoles": {
         "txt": "L · Oeste: Micke",
@@ -8965,8 +8969,9 @@ window.HORARIOS = {
         "aula": "Luna"
        },
        "Martes": {
-        "txt": "NL",
-        "tipo": "no_lectivo"
+        "txt": "L · Luna: Lucas",
+        "tipo": "lectivo",
+        "aula": "Luna"
        },
        "Miércoles": {
         "txt": "L · Sol: Álvaro",
@@ -9852,12 +9857,12 @@ window.HORARIOS = {
       "hora": "10:00",
       "dias": {
        "Lunes": {
-        "txt": "L · Luna: Estimulación del Lenguaje · T3",
+        "txt": "L · Luna: Estimulación del Lenguaje\n↗ Lucas→TO1",
         "tipo": "lectivo",
         "aula": "Luna"
        },
        "Martes": {
-        "txt": "L · Luna: Estimulación del Lenguaje\n↗ Lucas→O1",
+        "txt": "L · Luna: Estimulación del Lenguaje",
         "tipo": "lectivo",
         "aula": "Luna"
        },
@@ -11050,9 +11055,9 @@ window.HORARIOS = {
       "hora": "10:00",
       "dias": {
        "Lunes": {
-        "txt": "L · Estrella: Psicomotricidad · EF1",
+        "txt": "L · Luna: Lucas",
         "tipo": "lectivo",
-        "aula": "Estrella"
+        "aula": "Luna"
        },
        "Martes": {
         "txt": "L · Sol: Psicomotricidad · T2\n↗ Álvaro→TO2",
@@ -16092,11 +16097,11 @@ window.HORARIOS = {
       "hora": "10:00",
       "dias": {
        "Lunes": {
-        "asig": "Estimulación del Lenguaje"
+        "salida": "TO1",
+        "dest_nombre": "Irene"
        },
        "Martes": {
-        "salida": "O1",
-        "dest_nombre": "Lucía Cubillas"
+        "asig": "Estimulación del Lenguaje"
        },
        "Miércoles": {
         "asig": "Estimulación del Lenguaje"
@@ -16288,7 +16293,8 @@ window.HORARIOS = {
         "asig": "Inteligencia Emocional"
        },
        "Martes": {
-        "asig": "Juego"
+        "salida": "O1",
+        "dest_nombre": "Lucía Cubillas"
        },
        "Miércoles": {
         "asig": "Juego"
